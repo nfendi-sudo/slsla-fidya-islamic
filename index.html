@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>السلسلة الفضية - علوم إسلامية - منصة نوفل</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;700&display=swap');
+
+        :root {
+            --silver-dark: #2c3e50;
+            --silver-light: #bdc3c7;
+            --silver-glow: #ecf0f1;
+            --accent-gold: #d4af37;
+            --warning-red: #c0392b;
+        }
+
+        body {
+            background: linear-gradient(135deg, #2c3e50, #000000);
+            font-family: 'Cairo', sans-serif;
+            color: var(--silver-glow);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid var(--silver-light);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(189, 195, 199, 0.3);
+        }
+
+        /* تنسيق ملاحظة شهر رمضان */
+        .ramadan-notice {
+            background: rgba(212, 175, 55, 0.1);
+            border: 2px solid var(--accent-gold);
+            color: var(--accent-gold);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 1.2em;
+            line-height: 1.6;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 5px var(--accent-gold); }
+            to { box-shadow: 0 0 20px var(--accent-gold); }
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--silver-light);
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+        }
+
+        header h1 { color: var(--silver-light); font-family: 'Amiri', serif; font-size: 2.5em; margin: 0; }
+        .silver-tag { color: var(--accent-gold); font-weight: bold; letter-spacing: 2px; }
+
+        .tabs { display: flex; gap: 10px; justify-content: center; margin-bottom: 30px; }
+        .tab-btn {
+            background: transparent;
+            border: 1px solid var(--silver-light);
+            color: var(--silver-light);
+            padding: 12px 25px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .tab-btn:hover, .tab-btn.active {
+            background: var(--silver-light);
+            color: var(--silver-dark);
+            font-weight: bold;
+        }
+
+        .exam-sheet {
+            background: white;
+            color: #333;
+            padding: 40px;
+            border-radius: 10px;
+            display: none;
+            line-height: 1.8;
+        }
+
+        .ayat-box {
+            background: #f4f4f4;
+            border-right: 5px solid var(--silver-dark);
+            padding: 20px;
+            margin-bottom: 25px;
+            font-family: 'Amiri', serif;
+            font-size: 1.4em;
+            text-align: center;
+        }
+
+        .part-title {
+            background: var(--silver-dark);
+            color: white;
+            padding: 5px 15px;
+            display: inline-block;
+            margin: 20px 0 10px 0;
+        }
+
+        .q-list { padding-right: 20px; list-style-type: none; }
+        .q-list li { margin-bottom: 15px; font-weight: 500; border-bottom: 1px dashed #ddd; padding-bottom: 10px; }
+        
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="ramadan-notice">
+        <strong>🌙 تنبيه هام لطلبة النخبة:</strong><br>
+        كل الطلبة ملزمون بحل واجبات شهر رمضان المبارك. لقد حان وقت العمل والجد، فرمضان شهر للعبادة والاجتهاد وليس شهراً للراحة والتراخي. فلنترك الارتياح لفصل الصيف.. تذكروا دائماً أن عائلاتكم تنتظر فرحة نجاحكم، فلا تخذلوهم!
+    </div>
+
+    <header>
+        <span class="silver-tag">SILVER SERIES</span>
+        <h1>السلسلة الفضية في العلوم الإسلامية</h1>
+        <p>منصة نوفل: نحو العلامة الكاملة في البكالوريا</p>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-btn" onclick="openSubject('sub1')">الموضوع الأول (الشامل)</button>
+        <button class="tab-btn" onclick="openSubject('sub2')">الموضوع الثاني (المكثف)</button>
+    </div>
+
+    <div id="sub1" class="exam-sheet">
+        <div class="ayat-box">
+            قال تعالى: {وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ يَا أُولِي الْأَلْبَابِ لَعَلَّكُمْ تَتَّقُونَ} [البقرة: 179].
+        </div>
+        
+        <div class="part-title">الجزء الأول: (12 نقطة)</div>
+        <ul class="q-list">
+            <li>1- في الآية الكريمة وسيلة من وسائل القرآن الكريم في تثبيت العقيدة الإسلامية. استخرجها ثم اشرحها.</li>
+            <li>2- أشارت الآية إلى منهج الإسلام في محاربة الجريمة. 
+                <br>أ- عرّف <b>الجريمة</b> اصطلاحاً. 
+                <br>ب- القصاص عقوبة شرعية؛ صنفها ضمن أنواع العقوبات، ثم اذكر الحكمة منها.</li>
+            <li>3- رتب القصاص ضمن <b>مقاصد الشريعة الإسلامية</b> (الضروريات الخمس)، مع التعليل.</li>
+            <li>4- اعتمدت الشريعة في تشريع العقوبات على <b>مصادر التشريع</b>. 
+                <br>أ- عرّف "المصلحة المرسلة" واذكر شروط العمل بها.
+                <br>ب- هل يمكن إثبات عقوبة القصاص عن طريق العقل؟ علل.</li>
+        </ul>
+
+        <div class="part-title">الجزء الثاني: (08 نقاط)</div>
+        <ul class="q-list">
+            <li>1- الصلاة والعبادات تحقق <b>الصحة النفسية والجسمية</b>. 
+                <br>أ- كيف يحقق الإيمان الصحة النفسية من خلال "الفهم الصحيح للوجود والمصير"؟
+                <br>ب- استخرج من القرآن الكريم وسيلة للحفاظ على الصحة الجسمية (الوقاية أو العلاج).</li>
+            <li>2- توفي رجل وترك: (زوجة، أب، ابنة، وأخاً لغير أم). 
+                <br>أ- حدد نصيب كل وارث مع التعليل. 
+                <br>ب- اذكر اثنين من موانع الميراث.</li>
+        </ul>
+    </div>
+
+    <div id="sub2" class="exam-sheet">
+        <div class="ayat-box">
+            قال تعالى: {يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَذَرُوا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُؤْمِنِينَ} [البقرة: 278].
+        </div>
+
+        <div class="part-title">الجزء الأول: (12 نقطة)</div>
+        <ul class="q-list">
+            <li>1- الربا من الكبائر المحرمة. 
+                <br>أ- عرف <b>الربا</b> لغة واصطلاحاً. 
+                <br>ب- ما هي العلة في تحريم الربا في "الأصناف الستة" (الذهب والفضة)؟</li>
+            <li>2- حدد نوع الربا في المعاملات الآتية مع التعليل:
+                <br>- مبادلة 100 غرام ذهب قديم بـ 80 غرام ذهب جديد حالاً.
+                <br>- اقترض شخص مبلغاً من المال على أن يرده بزيادة بعد شهر.</li>
+            <li>3- اربط تحريم الربا بـ <b>مقاصد الشريعة</b>. أي مقيد يحميه هذا التحريم؟</li>
+            <li>4- من <b>مصادر التشريع</b> "الإجماع". عرفه، واذكر مثالاً على إجماع الصحابة في مسألة اقتصادية أو تشريعية.</li>
+        </ul>
+
+        <div class="part-title">الجزء الثاني: (08 نقاط)</div>
+        <ul class="q-list">
+            <li>1- الانحرافات السلوكية تهدد <b>الصحة النفسية</b>. 
+                <br>أ- وضح دور "تزكية النفس بالعبادات" في مواجهة الانحراف والجريمة.
+                <br>ب- ما الفرق بين "الحدود" و"التعزير" من حيث المقدار والعفو؟</li>
+            <li>2- <b>الميراث:</b> ما هي الحكمة من تفاوت الأنصبة في الميراث بين الرجل والمرأة في حالات معينة؟ (أجب باختصار من خلال معايير الميراث).</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    function openSubject(id) {
+        document.querySelectorAll('.exam-sheet').forEach(sheet => sheet.style.display = 'none');
+        document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+        document.getElementById(id).style.display = 'block';
+        if(event) event.currentTarget.classList.add('active');
+    }
+    // فتح الموضوع الأول تلقائياً عند التحميل
+    window.onload = () => {
+        openSubject('sub1');
+        document.querySelector('.tab-btn').classList.add('active');
+    };
+</script>
+
+</body>
+</html>
